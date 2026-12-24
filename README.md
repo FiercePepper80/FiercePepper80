@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm FiercePepper80 🔥
 
-<!--
-**FiercePepper80/FiercePepper80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · Thinking about type systems
 
-Here are some ideas to get you started:
+Freelance developer | C++ & Python. Exploring Swift. Into tabletop RPGs. Native French, fluent Slovak. 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Speaks Arabic
+
+**Off the clock:** I debug better after coffee.
+
+**Quick intro:** Web developer · Go & PostgreSQL.
+
+**Interests:** type systems and performance
+
+**What I'm up to:** Exploring distributed systems; Learning Python and Elixir; Around Heidelberg.
+
+**Toolbox:** Python & pandas, OCaml, Haskell, PHP, Ruby, Swift & iOS
+
+Thanks for stopping by!
